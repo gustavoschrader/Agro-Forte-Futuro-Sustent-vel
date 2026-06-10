@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <style>
+        /* Importando fontes modernas e limpas do Google */
+        @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Montserrat:wght@400;600;700&display=swap');
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #f7fee7 0%, #fef9c3 50%, #ecfeff 100%);
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        /* Topo do site muito vivo, colorido e alegre */
+        header {
+            background: linear-gradient(135deg, #059669, #d97706, #0284c7);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(5, 150, 105, 0.2);
+            border-bottom: 6px solid #eab308;
+        }
+
+        header h1 { 
+            font-family: 'Comfortaa', cursive; 
+            margin: 0; 
+            font-size: 3em; 
+            text-shadow: 2px 4px 8px rgba(0,0,0,0.25); 
+        }
+        header p { margin: 15px 0 0 0; font-size: 1.3em; font-weight: 600; opacity: 0.95; }
+
+        .container {
+            max-width: 950px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Painel Informativo sobre a Organização do Site */
+        .organizacao-painel {
+            background-color: #f8fafc;
+            border: 4px solid #3b82f6;
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .organizacao-painel h2 { color: #1d4ed8; margin-top: 0; font-family: 'Comfortaa', cursive; }
+
+        /* Estilo Criativo e Colorido dos Cards de Texto */
+        .card-texto {
+            background: white;
+            border-radius: 25px;
+            padding: 35px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            transition: transform 0.3s ease;
+        }
+
+        .card-texto:hover {
+            transform: scale(1.01); /* Leve efeito de crescimento ao ler */
+        }
+
+        /* Cores de destaque para cada seção da narrativa */
+        .secao-verde { border-left: 12px solid #10b981; }
+        .secao-laranja { border-left: 12px solid #f97316; }
+        .secao-azul { border-left: 12px solid #06b6d4; }
+
+        .card-texto h2 { margin-top: 0; font-size: 1.8em; font-family: 'Comfortaa', cursive; }
+        .secao-verde h2 { color: #065f46; }
+        .secao-laranja h2 { color: #9a3412; }
+        .secao-azul h2 { color: #155e75; }
+
+        /* Estilo dos parágrafos de texto longo */
+        p { margin-bottom: 20px; font-size: 1.1em; text-align: justify; }
+        
+        /* Destacando palavras importantes no meio do texto */
+        .destaque {
+            background-color: #fef08a;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        /* Imagens bem integradas aos textos */
+        .imagem-narrativa {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* 🎮 Seção Interativa e Divertida */
+        .interacao-card {
+            background: linear-gradient(135deg, #fef2f2, #fee2e2);
+            border: 3px solid #f87171;
+            text-align: center;
+        }
+        .interacao-card h2 { color: #991b1b; }
+
+        .btn-voto {
+            background: linear-gradient(45deg, #10b981, #059669);
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            font-size: 1.1em;
+            font-weight: bold;
+            font-family: 'Montserrat', sans-serif;
+            border-radius: 50px;
+            cursor: pointer;
+            margin: 10px;
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+            transition: 0.2s ease;
+        }
+
+        .btn-voto.secundario {
+            background: linear-gradient(45deg, #3b82f6, #2563eb);
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+        }
+
+        .btn-voto:hover {
+            transform: translateY(-3px);
+            filter: brightness(1.1);
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #1e293b;
+            color: #94a3b8;
+            margin-top: 60px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Agro Forte, Futuro Sustentável</h1>
+        <p>🌿 Conectando Conhecimento, Tecnologia e Consciência Ambiental 📊</p>
+    </header>
+
+    <div class="container">
+
+        <section class="organizacao-painel">
+            <h2>🗺️ Como este Site está Organizado:</h2>
+            <p>Seja muito bem-vindo ao nosso espaço de leitura e conscientização! Este site foi desenhado de forma muito colorida e criativa para guiar você através de dados fundamentais sobre a nossa produção agrícola. Aqui você encontrará:</p>
+            <ul>
+                <li><strong>A Jornada da Produção (Texto Verde):</strong> Uma introdução completa sobre a imensa quantidade de alimentos que o Brasil produz todos os anos para exportação.</li>
+                <li><strong>O Desafio da Sustentabilidade (Texto Laranja):</strong> A análise de como podemos manter esses números altos sem agredir o ecossistema.</li>
+                <li><strong>O Papel da Tecnologia (Texto Azul):</strong> Detalhes sobre o uso de inovações científicas modernas no campo.</li>
+                <li><strong>Painel de Participação:</strong> Um encerramento interativo onde você pode deixar registrado o seu ponto de vista!</li>
+            </ul>
+        </section>
+
+        <section class="card-texto secao-verde">
+            <h2>🌾 Parte 1: O Brasil como o Celeiro do Mundo</h2>
+            <p>A produção agrícola brasileira é uma das maiores engrenagens econômicas do nosso país. Atualmente, o agronegócio é responsável por movimentar bilhões de dólares anualmente, quebrando recordes de safras de grãos a cada ciclo. O Brasil destaca-se mundialmente como o principal exportador de commodities essenciais como a <span class="destaque">soja, o complexo sucroalcooleiro (açúcar e etanol) e o café</span>, atendendo à demanda alimentar de bilhões de pessoas em todos os continentes do planeta.</p>
+            
+            <img src="https://images.unsplash.com/photo-1592982537447-7440771109a3?auto=format&fit=crop&w=1000&q=80" alt="Plantação agrícola extensa" class="imagem-narrativa">
+
+            <p>Toda essa gigantesca escala de produção exige uma logística complexa, que começa no preparo minucioso do solo, passa pelo monitoramento climático diário e termina no transporte eficiente até os grandes complexos portuários nacionais. Compreender a escala desses números nos ajuda a perceber a enorme responsabilidade que o país carrega na segurança alimentar global.</p>
+        </section>
+
+        <section class="card-texto secao-laranja">
+            <h2>🌍 Parte 2: O Equilíbrio Necessário</h2>
+            <p>Apesar do orgulho em sermos um gigante produtivo, surge o questionamento crucial: como continuar expandindo nossas exportações sem esgotar as nossas riquezas naturais? A resposta para essa pergunta reside no conceito de <span class="destaque">desenvolvimento sustentável</span>. O agronegócio moderno precisa caminhar lado a lado com leis rígidas de preservação, combate ao desmatamento ilegal e proteção integral das bacias hidrográficas.</p>
+            
+            <img src="https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&w=1000&q=80" alt="Campo de cultivo verdejante" class="imagem-narrativa">
+
+            <p>Preservar as florestas nativas e a biodiversidade não é apenas uma obrigação moral, mas também uma necessidade econômica. Os compradores internacionais exigem, cada vez mais, selos de certificação verde que garantam que os alimentos foram produzidos sem causar danos ao meio ambiente. Portanto, a ecologia e a economia não são inimigas; elas precisam funcionar em perfeita harmonia.</p>
+        </section>
+
+        <section class="card-texto secao-azul">
+            <h2>⚙️ Parte 3: A Ciência no Campo</h2>
+            <p>A grande chave para alcançar essa harmonia é a tecnologia. A chamada <span class="destaque">Agricultura 4.0</span> utiliza softwares de inteligência artificial, sensores inteligentes instalados diretamente no solo e sistemas de mapeamento via satélite. Essas ferramentas tecnológicas coletam dados em tempo real sobre a umidade da terra e a saúde das plantas.</p>
+            
+            <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=1000&q=80" alt="Tecnologia aplicada na lavoura" class="imagem-narrativa">
+
+            <p>Com essas informações precisas em mãos, os produtores conseguem aplicar insumos e água apenas nas áreas exatas onde há necessidade, reduzindo drasticamente o desperdício de recursos. Dessa forma, conseguimos aumentar a quantidade produzida por hectare (produtividade), sem a necessidade de avançar sobre novas áreas de mata nativa.</p>
+        </section>
+
+        <section class="card-texto interacao-card">
+            <h2>🎮 Painel de Opinião do Visitante</h2>
+            <p>Depois de ler toda a nossa narrativa sobre o equilíbrio entre a grande produção de exportação e a sustentabilidade, qual é a sua opinião sobre o futuro do nosso planeta?</p>
+            
+            <button class="btn-voto" onclick="alert('Obrigado pelo seu voto! Você concorda que a tecnologia e a ciência guiarão o nosso campo rumo a um futuro limpo. 🌱')">A Tecnologia vai salvar o futuro!</button>
+            <button class="btn-voto secundario" onclick="alert('Voto registrado! Você acredita que a conscientização humana e a mudança de hábitos de consumo são os pilares mais urgentes. 🌍')">Precisamos focar em Conscientização!</button>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>📚 Projeto de Biologia e Geografia | 1ª Série do Ensino Médio | 2026</p>
+    </footer>
+
+</body>
+</html>
